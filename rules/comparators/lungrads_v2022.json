@@ -1,0 +1,6 @@
+{"name": "Lung-RADS v2022 (category 3 or higher, as implementable on NLST)",
+ "clauses": [
+  {"round": "baseline", "attenuation": ["solid", "part_solid"], "min_size": 6.0},
+  {"round": "any", "status": "new", "attenuation": ["ggo"], "min_size": 30.0},
+  {"round": "followup", "status": "new_or_growing", "attenuation": ["solid", "part_solid"], "min_size": 4.0}
+ ]}
