@@ -9,7 +9,7 @@ A drop-in extension of the competitive swarm optimizer that makes the winners of
 ![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 ![NumPy](https://img.shields.io/badge/numpy-1.26-orange)
 ![Benchmarks](https://img.shields.io/badge/benchmarks-CEC2017%20%7C%20CEC2022-green)
-![Version](https://img.shields.io/badge/version-1.1-lightgrey)
+![Version](https://img.shields.io/badge/version-1.0-lightgrey)
 
 [Features](#features) •
 [Installation](#installation) •
